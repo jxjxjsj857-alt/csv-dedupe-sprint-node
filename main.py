@@ -1,3 +1,4 @@
+"""Write the entry text: a one-pass Node CSV dedupe program (main.mjs)."""
 import os
 
 ENTRY = """// main.mjs - fastest CSV dedupe: one pass, one Set, no parsing.
